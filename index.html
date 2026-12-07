@@ -83,6 +83,17 @@
     <main id="conteudo">
     <!-- Hero Section -->
     <section id="inicio" class="site-hero">
+        <!-- Background Carousel -->
+        <div class="hero-carousel-container" aria-hidden="true">
+            <img class="hero-slide active" src="/assets/img/04.png" alt="" fetchpriority="high">
+            <template id="hero-slides">
+                <img class="hero-slide" src="/assets/img/03.png" alt="">
+                <img class="hero-slide" src="/assets/img/02.png" alt="">
+                <img class="hero-slide" src="/assets/img/01.png" alt="">
+            </template>
+            <div class="hero-overlay"></div>
+        </div>
+        
         <div class="hero-content">
             <h1>
                 Boteco Bangu <span class="hero-location">no Bangu Shopping</span>
@@ -95,6 +106,7 @@
                 <a href="https://wa.me/5521966041648" class="btn-outline">Fale pelo WhatsApp</a>
             </div>
         </div>
+        <button id="hero-motion" class="hero-motion" type="button" hidden>Pausar imagens</button>
     </section>
 
     <section id="happy-hour" class="event-section happy-hour" aria-labelledby="happy-title">
@@ -161,13 +173,14 @@
     </section>
 
     <section id="sobre" class="event-section about-section" aria-labelledby="sobre-title">
-        <div class="event-container about-content">
+        <div class="event-container section-columns">
             <div>
                 <h2 id="sobre-title">Comida de boteco na Zona Oeste</h2>
                 <p>No Boteco Bangu, a tradição dos botecos de bairro ganha um espaço no Bangu Shopping. Tem chopp gelado, petiscos feitos na hora e opções para compartilhar no almoço ou reunir a turma.</p>
                 <p>O cardápio reúne clássicos como bolinho de feijoada, além de bebidas e outras opções da casa.</p>
                 <a href="/cardapio.html" class="btn-primary">Ver cardápio completo</a>
             </div>
+            <img src="/assets/img/03.png" alt="" class="section-image" loading="lazy" decoding="async">
         </div>
     </section>
 
