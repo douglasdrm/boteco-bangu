@@ -11,9 +11,9 @@
     <meta property="og:title" content="Boteco Bangu | Restaurante no Bangu Shopping">
     <meta property="og:description" content="Boteco no Bangu Shopping, na Zona Oeste do Rio. Confira o cardápio, o Happy Hour diário das 16h às 20h e a programação de música ao vivo.">
     <meta property="og:url" content="https://botecobangu.com.br/">
-    <meta property="og:image" content="https://botecobangu.com.br/assets/img/04.png">
-    <meta property="og:image:alt" content="Imagem de destaque do Boteco Bangu">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","@id":"https://botecobangu.com.br/#restaurante","name":"Boteco Bangu","url":"https://botecobangu.com.br/","description":"Boteco no Bangu Shopping, na Zona Oeste do Rio. Confira o cardápio, o Happy Hour diário das 16h às 20h e a programação de música ao vivo.","image":"https://botecobangu.com.br/assets/img/04.png","telephone":"+55 21 96604-1648","hasMenu":"https://botecobangu.com.br/cardapio.html","address":{"@type":"PostalAddress","streetAddress":"Rua Fonseca, 240","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"21820-005","addressCountry":"BR"},"sameAs":["https://www.instagram.com/boteco.bangu/"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"22:00"},"servesCuisine":"Brasileira"}</script>
+    <meta property="og:image" content="https://botecobangu.com.br/assets/img/Logo_logo-site.png">
+    <meta property="og:image:alt" content="Logo do Boteco Bangu">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","@id":"https://botecobangu.com.br/#restaurante","name":"Boteco Bangu","url":"https://botecobangu.com.br/","description":"Boteco no Bangu Shopping, na Zona Oeste do Rio. Confira o cardápio, o Happy Hour diário das 16h às 20h e a programação de música ao vivo.","telephone":"+55 21 96604-1648","hasMenu":"https://botecobangu.com.br/cardapio.html","address":{"@type":"PostalAddress","streetAddress":"Rua Fonseca, 240","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"21820-005","addressCountry":"BR"},"sameAs":["https://www.instagram.com/boteco.bangu/","https://share.google/CWdOQkxdNa0kJrgGN"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"22:00"},"servesCuisine":"Brasileira","logo":"https://botecobangu.com.br/assets/img/Logo_logo-site.png"}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Paytone+One&amp;display=swap">
@@ -83,17 +83,6 @@
     <main id="conteudo">
     <!-- Hero Section -->
     <section id="inicio" class="site-hero">
-        <!-- Background Carousel -->
-        <div class="hero-carousel-container" aria-hidden="true">
-            <img class="hero-slide active" src="/assets/img/04.png" alt="" fetchpriority="high">
-            <template id="hero-slides">
-                <img class="hero-slide" src="/assets/img/03.png" alt="">
-                <img class="hero-slide" src="/assets/img/02.png" alt="">
-                <img class="hero-slide" src="/assets/img/01.png" alt="">
-            </template>
-            <div class="hero-overlay"></div>
-        </div>
-        
         <div class="hero-content">
             <h1>
                 Boteco Bangu <span class="hero-location">no Bangu Shopping</span>
@@ -106,13 +95,15 @@
                 <a href="https://wa.me/5521966041648" class="btn-outline">Fale pelo WhatsApp</a>
             </div>
         </div>
-        <button id="hero-motion" class="hero-motion" type="button" hidden>Pausar imagens</button>
     </section>
 
     <section id="happy-hour" class="event-section happy-hour" aria-labelledby="happy-title">
         <div class="event-container">
             <div class="event-heading">
-                <h2 id="happy-title">Happy Hour <em>à Bangu</em></h2>
+                <h2 id="happy-title">
+                    <span class="visually-hidden">Happy Hour à Bangu</span>
+                    <img class="happy-logo" src="/assets/img/Happy%20Hour.svg" alt="" width="598" height="404" loading="lazy" decoding="async">
+                </h2>
                 <p>Todos os dias, das <time datetime="16:00">16h</time> às <time datetime="20:00">20h</time>, no Bangu Shopping.</p>
                 <p id="happy-status" class="happy-status" hidden></p>
             </div>
@@ -170,34 +161,29 @@
     </section>
 
     <section id="sobre" class="event-section about-section" aria-labelledby="sobre-title">
-        <div class="event-container section-columns">
+        <div class="event-container about-content">
             <div>
                 <h2 id="sobre-title">Comida de boteco na Zona Oeste</h2>
                 <p>No Boteco Bangu, a tradição dos botecos de bairro ganha um espaço no Bangu Shopping. Tem chopp gelado, petiscos feitos na hora e opções para compartilhar no almoço ou reunir a turma.</p>
                 <p>O cardápio reúne clássicos como bolinho de feijoada, além de bebidas e outras opções da casa.</p>
                 <a href="/cardapio.html" class="btn-primary">Ver cardápio completo</a>
             </div>
-            <img src="/assets/img/03.png" alt="" class="section-image" loading="lazy" decoding="async">
         </div>
     </section>
 
-    <section id="galeria" class="event-section gallery-section" aria-labelledby="gallery-title">
+    <section id="instagram" class="event-section instagram-section" aria-labelledby="instagram-title">
         <div class="event-container">
-            <h2 id="gallery-title">Nosso dia a dia</h2>
-            <div class="site-gallery">
-                <img src="/assets/img/01.png" alt="" loading="lazy" decoding="async">
-                <img src="/assets/img/02.png" alt="" loading="lazy" decoding="async">
-                <img src="/assets/img/03.png" alt="" loading="lazy" decoding="async">
-                <img src="/assets/img/04.png" alt="" loading="lazy" decoding="async">
-            </div>
+            <h2 id="instagram-title">Boteco Bangu no Instagram</h2>
+            <p>Acompanhe as fotos, os vídeos e as novidades do boteco em <strong>@boteco.bangu</strong>.</p>
+            <a class="btn-primary" href="https://www.instagram.com/boteco.bangu/">Ver fotos e publicações</a>
         </div>
     </section>
 
     <section id="avaliacoes" class="event-section review-section" aria-labelledby="review-title">
         <div class="event-container">
             <h2 id="review-title">Avaliações no Google</h2>
-            <p>Encontre o perfil do Boteco Bangu no Google Maps para ler os comentários de quem já visitou ou deixar a sua avaliação.</p>
-            <a class="btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Boteco+Bangu%2C+Bangu+Shopping%2C+Rio+de+Janeiro">Buscar o Boteco no Google Maps</a>
+            <p>Leia os comentários de quem já visitou o Boteco Bangu ou deixe sua avaliação no nosso perfil.</p>
+            <a class="btn-primary" href="https://share.google/CWdOQkxdNa0kJrgGN">Ver perfil e avaliações no Google</a>
         </div>
     </section>
 
@@ -233,7 +219,6 @@
         <div class="event-container">
             <a href="/" class="site-brand"><img src="/assets/img/Logo_logo-site.png" alt="Boteco Bangu" loading="lazy" decoding="async"></a>
             <div class="footer-links">
-                <a href="#galeria">Galeria</a>
                 <a href="#avaliacoes">Avaliações</a>
                 <a href="https://www.instagram.com/boteco.bangu/">Instagram</a>
                 <a href="https://wa.me/5521966041648">WhatsApp</a>

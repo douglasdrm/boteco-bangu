@@ -71,55 +71,6 @@
         });
     }
 
-    function initCarousel() {
-        const carousel = document.querySelector(".site-hero .hero-carousel-container");
-        const slides = [carousel.querySelector(".hero-slide"),
-            ...document.getElementById("hero-slides").content.querySelectorAll("img")];
-        const button = document.getElementById("hero-motion");
-        const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-        let timer;
-        let paused = false;
-        let active = 0;
-        let cursor = 0;
-        let generation = 0;
-
-        function update() {
-            generation += 1;
-            clearInterval(timer);
-            button.hidden = motion.matches;
-            button.textContent = paused ? "Retomar imagens" : "Pausar imagens";
-            if (!paused && !motion.matches && !document.hidden) {
-                timer = setInterval(advance, 6000);
-            }
-        }
-
-        async function advance() {
-            const currentGeneration = generation;
-            cursor = (cursor + 1) % slides.length;
-            const next = cursor;
-            const image = slides[next];
-            if (!carousel.contains(image)) carousel.prepend(image);
-
-            try {
-                await image.decode();
-                if (currentGeneration !== generation || next !== cursor) return;
-                slides[active].classList.remove("active");
-                image.classList.add("active");
-                active = next;
-            } catch {
-                // Keep the currently visible image if the next file fails to load.
-            }
-        }
-
-        button.addEventListener("click", () => {
-            paused = !paused;
-            update();
-        });
-        motion.addEventListener("change", update);
-        document.addEventListener("visibilitychange", update);
-        update();
-    }
-
     function upcomingShows(weekly, exceptions, now, days) {
         const start = new Date(now.date + "T00:00:00Z");
         const upcoming = [];
@@ -250,7 +201,6 @@
     }
 
     initMenu();
-    initCarousel();
     initMap();
     initSchedule();
 })();
