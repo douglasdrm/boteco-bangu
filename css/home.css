@@ -366,3 +366,52 @@ main[id], main section[id] { scroll-margin-top: 5rem; }
     html { scroll-behavior: auto; }
     .site-hero .hero-slide { transition: none; }
 }
+
+.happy-intro, .agenda-intro {
+    display: grid;
+    gap: clamp(1.25rem, 4vw, 3rem);
+    align-items: center;
+    margin-bottom: 1.75rem;
+}
+
+.happy-intro .event-heading, .agenda-intro .event-heading { margin-bottom: 0; }
+
+.happy-drink {
+    display: grid;
+    place-items: center;
+    min-block-size: clamp(10rem, 25vw, 17rem);
+    border: 1px solid #e7aa5880;
+    border-radius: .85rem;
+    background: radial-gradient(ellipse at 50% 35%, #ffe7b2, #d18a37);
+}
+
+.happy-drink img {
+    width: min(53%, 12rem);
+    height: clamp(8rem, 19vw, 13.5rem);
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.agenda-visual { margin: 0; }
+
+.agenda-visual img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 8;
+    object-fit: cover;
+    object-position: center;
+    border-radius: .85rem;
+    background: linear-gradient(120deg, #f5dfbb, #deb486);
+}
+
+.agenda-visual figcaption {
+    margin-top: .4rem;
+    color: #694148;
+    font-size: .85rem;
+}
+
+@media (min-width: 761px) {
+    .happy-intro, .agenda-intro {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    }
+}
