@@ -304,7 +304,7 @@ main[id], main section[id] { scroll-margin-top: 5rem; }
     align-items: center;
 }
 
-.section-columns p, .review-section p { max-width: 38rem; }
+.section-columns p { max-width: 38rem; }
 .section-image {
     display: block;
     width: 100%;
@@ -315,9 +315,6 @@ main[id], main section[id] { scroll-margin-top: 5rem; }
 .instagram-section p { max-width: 38rem; }
 .instagram-section { background: #fff5e7; }
 
-.review-section { background: #4d0b0e; color: #fff8eb; }
-.review-section h2 { color: #fff8eb; }
-.review-section a:focus-visible { outline-color: var(--gold); }
 .contact-section { background: #fffdf8; }
 .contact-links { padding: 0; list-style: none; }
 .contact-links li + li { margin-top: .35rem; }
@@ -418,18 +415,11 @@ main[id], main section[id] { scroll-margin-top: 5rem; }
     }
 }
 
-.instagram-posts, .reviews-list, #reviews-attributions {
+.instagram-posts {
     padding: 0;
     list-style: none;
-}
-
-.instagram-posts, .reviews-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
     gap: .75rem;
-}
-
-.instagram-posts {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     margin: 1.25rem 0;
 }
@@ -460,52 +450,6 @@ main[id], main section[id] { scroll-margin-top: 5rem; }
     font-weight: 700;
     font-size: .8rem;
 }
-
-.reviews-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .65rem;
-    margin-top: 1rem;
-}
-
-.reviews-status { color: #fff4d4; }
-.review-results { margin-top: 1.5rem; }
-.reviews-summary { font-weight: 800; }
-.reviews-list { margin: .75rem 0; }
-
-.review-card {
-    min-width: 0;
-    padding: 1rem;
-    border-radius: .6rem;
-    background: #fffdf8;
-    color: var(--ink);
-    overflow-wrap: anywhere;
-}
-
-.review-author { display: flex; align-items: center; gap: .5rem; font-weight: 700; }
-.review-author img { border-radius: 50%; flex: none; }
-.review-card > p { margin-block: .55rem; }
-.review-meta { font-size: .9rem; }
-.review-source { color: var(--wine); font-weight: 700; }
-.review-card :focus-visible { outline-color: #c3530b; }
-
-.reviews-credit {
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: center;
-    column-gap: .75rem;
-}
-
-.google-attribution {
-    padding: .25rem .55rem;
-    border-radius: .25rem;
-    color: #1f1f1f;
-    background: white;
-    font: 500 12px/1.5 Roboto, Arial, sans-serif;
-    white-space: nowrap;
-}
-
-#reviews-attributions { margin: 0; font-size: .85rem; }
 
 @media (min-width: 761px) {
     .instagram-posts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
