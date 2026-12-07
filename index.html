@@ -12,35 +12,12 @@
     <meta property="og:description" content="Boteco no Bangu Shopping, na Zona Oeste do Rio. Confira o cardápio, o Happy Hour diário das 16h às 20h e a programação de música ao vivo.">
     <meta property="og:url" content="https://botecobangu.com.br/">
     <meta property="og:image" content="https://botecobangu.com.br/assets/img/04.png">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","@id":"https://botecobangu.com.br/#restaurante","name":"Boteco Bangu","url":"https://botecobangu.com.br/","description":"Boteco no Bangu Shopping, na Zona Oeste do Rio. Confira o cardápio, o Happy Hour diário das 16h às 20h e a programação de música ao vivo.","image":"https://botecobangu.com.br/assets/img/04.png","telephone":"+55 21 96604-1648","hasMenu":"https://botecobangu.com.br/cardapio.html","address":{"@type":"PostalAddress","streetAddress":"Rua Fonseca, 240","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"21820-005","addressCountry":"BR"},"sameAs":["https://www.instagram.com/boteco.bangu/"]}</script>
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        wine: '#7b1113',
-                        gold: '#facc15',
-                        'deep-red': '#4a0404',
-                    }
-                }
-            }
-        }
-    </script>
-    
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@400;700;900&family=Paytone+One&display=swap" rel="stylesheet">
-    
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/home.css">
-    
+    <meta property="og:image:alt" content="Imagem de destaque do Boteco Bangu">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","@id":"https://botecobangu.com.br/#restaurante","name":"Boteco Bangu","url":"https://botecobangu.com.br/","description":"Boteco no Bangu Shopping, na Zona Oeste do Rio. Confira o cardápio, o Happy Hour diário das 16h às 20h e a programação de música ao vivo.","image":"https://botecobangu.com.br/assets/img/04.png","telephone":"+55 21 96604-1648","hasMenu":"https://botecobangu.com.br/cardapio.html","address":{"@type":"PostalAddress","streetAddress":"Rua Fonseca, 240","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"21820-005","addressCountry":"BR"},"sameAs":["https://www.instagram.com/boteco.bangu/"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"22:00"},"servesCuisine":"Brasileira"}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Paytone+One&amp;display=swap">
+    <link rel="stylesheet" href="/css/home.css">
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/img/cropped-Logo_favicon.png">
     <!-- Meta Pixel Code -->
@@ -67,64 +44,64 @@
       gtag('config', 'G-V54PKFDRCZ');
     </script>
 </head>
-<body class="bg-gray-50 text-gray-900">
+<body>
     <noscript><img alt="" width="1" height="1" hidden src="https://www.facebook.com/tr?id=915299581355320&amp;ev=PageView&amp;noscript=1"></noscript>
     <a class="site-skip" href="#conteudo">Ir para o conteúdo</a>
 
     <!-- Header / Navbar -->
     <nav class="site-nav" aria-label="Navegação principal">
         <div class="site-nav-inner">
-            <a href="/" class="flex items-center">
-                <img src="assets/img/Logo_logo-site.png" alt="Boteco Bangu" class="h-12 md:h-16">
+            <a href="/" class="site-brand">
+                <img src="assets/img/Logo_logo-site.png" alt="Boteco Bangu">
             </a>
             
             <!-- Desktop Menu -->
             <div class="site-nav-links">
-                <a href="/cardapio.html" class="hover:text-gold transition-colors">Cardápio</a>
-                <a href="/jogos.html" class="text-gold"><i class="fas fa-gamepad mr-1"></i> Boteco Play</a>
+                <a href="/cardapio.html">Cardápio</a>
+                <a href="/jogos.html">Boteco Play</a>
                 <a href="#happy-hour">Happy Hour</a>
                 <a href="#agenda">Agenda</a>
-                <a href="#contato" class="hover:text-gold transition-colors">Contato</a>
+                <a href="#contato">Como chegar</a>
             </div>
             
             <!-- Mobile Menu Button -->
             <button id="menu-btn" class="site-menu-button" type="button" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false" hidden>
-                <i class="fas fa-bars"></i>
+                Menu
             </button>
         </div>
         
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="site-menu-panel hidden" hidden>
-            <a href="/cardapio.html" class="py-2 hover:bg-red-800 rounded">Cardápio</a>
-            <a href="/jogos.html" class="py-2 text-gold border border-gold/30 rounded"><i class="fas fa-gamepad mr-1"></i> Boteco Play</a>
-            <a href="#happy-hour" class="py-2">Happy Hour</a>
-            <a href="#agenda" class="py-2">Agenda</a>
-            <a href="#contato" class="py-2 hover:bg-red-800 rounded">Contato</a>
+        <div id="mobile-menu" class="site-menu-panel" hidden>
+            <a href="/cardapio.html">Cardápio</a>
+            <a href="/jogos.html">Boteco Play</a>
+            <a href="#happy-hour">Happy Hour</a>
+            <a href="#agenda">Agenda</a>
+            <a href="#contato">Como chegar</a>
         </div>
     </nav>
 
     <main id="conteudo">
     <!-- Hero Section -->
-    <section id="inicio" class="site-hero relative flex items-center justify-center text-center text-white">
+    <section id="inicio" class="site-hero">
         <!-- Background Carousel -->
         <div class="hero-carousel-container" aria-hidden="true">
-            <img class="hero-slide active" src="assets/img/04.png" alt="" fetchpriority="high">
+            <img class="hero-slide active" src="/assets/img/04.png" alt="" fetchpriority="high">
             <template id="hero-slides">
-                <img class="hero-slide" src="assets/img/03.png" alt="">
-                <img class="hero-slide" src="assets/img/02.png" alt="">
-                <img class="hero-slide" src="assets/img/01.png" alt="">
+                <img class="hero-slide" src="/assets/img/03.png" alt="">
+                <img class="hero-slide" src="/assets/img/02.png" alt="">
+                <img class="hero-slide" src="/assets/img/01.png" alt="">
             </template>
             <div class="hero-overlay"></div>
         </div>
         
-        <div class="relative z-20 px-4 max-w-4xl">
-            <h1 class="text-3xl md:text-7xl font-paytone mb-6 leading-tight uppercase">
-                Boteco Bangu <span class="text-gold block">no Bangu Shopping</span>
+        <div class="hero-content">
+            <h1>
+                Boteco Bangu <span class="hero-location">no Bangu Shopping</span>
             </h1>
-            <p class="text-lg md:text-2xl mb-10 font-montserrat">
+            <p>
                 Chopp gelado, petiscos incríveis e o melhor clima de boteco carioca no coração do Bangu Shopping.
             </p>
-            <div class="flex flex-col md:flex-row gap-4 justify-center">
+            <div class="site-actions">
                 <a href="/cardapio.html" class="btn-primary">Ver cardápio</a>
                 <a href="https://wa.me/5521966041648" class="btn-outline">Fale pelo WhatsApp</a>
             </div>
@@ -192,122 +169,81 @@
         </div>
     </section>
 
-    <!-- Sobre Section -->
-    <section class="py-20 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                <div>
-                    <img src="assets/img/03.png" alt="" class="rounded-2xl shadow-2xl" loading="lazy">
-                </div>
-                <div>
-                    <h2 class="text-3xl md:text-5xl font-paytone text-red-700 mb-6 uppercase">O Verdadeiro Sabor Carioca</h2>
-                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
-                        No Boteco Bangu, a gente mantém viva a tradição dos botecos de bairro com um toque moderno e muito sabor. 
-                    </p>
-                    <p class="text-lg text-gray-700 mb-8 leading-relaxed">
-                        Nosso chopp é dos mais gelados, os petiscos são feitos na hora e o atendimento tem aquele jeitinho carioca que só a gente sabe fazer.
-                    </p>
-                    <div class="flex items-center text-red-700 font-bold mb-8">
-                        <i class="far fa-clock text-2xl mr-3"></i>
-                        <span>Todos os dias, das 11h às 22h</span>
-                    </div>
-                </div>
+    <section id="sobre" class="event-section about-section" aria-labelledby="sobre-title">
+        <div class="event-container section-columns">
+            <div>
+                <h2 id="sobre-title">Comida de boteco na Zona Oeste</h2>
+                <p>No Boteco Bangu, a tradição dos botecos de bairro ganha um espaço no Bangu Shopping. Tem chopp gelado, petiscos feitos na hora e opções para compartilhar no almoço ou reunir a turma.</p>
+                <p>O cardápio reúne clássicos como bolinho de feijoada, além de bebidas e outras opções da casa.</p>
+                <a href="/cardapio.html" class="btn-primary">Ver cardápio completo</a>
+            </div>
+            <img src="/assets/img/03.png" alt="" class="section-image" loading="lazy" decoding="async">
+        </div>
+    </section>
+
+    <section id="galeria" class="event-section gallery-section" aria-labelledby="gallery-title">
+        <div class="event-container">
+            <h2 id="gallery-title">Nosso dia a dia</h2>
+            <div class="site-gallery">
+                <img src="/assets/img/01.png" alt="" loading="lazy" decoding="async">
+                <img src="/assets/img/02.png" alt="" loading="lazy" decoding="async">
+                <img src="/assets/img/03.png" alt="" loading="lazy" decoding="async">
+                <img src="/assets/img/04.png" alt="" loading="lazy" decoding="async">
             </div>
         </div>
     </section>
 
-    <!-- Cardápio Teaser -->
-    <section class="py-20 bg-red-50 text-center">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-5xl font-paytone text-red-700 mb-8 uppercase">Um Pouco do Nosso Cardápio</h2>
-            <div class="max-w-4xl mx-auto mb-12">
-                <p class="text-xl text-gray-600">De clássicos como bolinho de feijoada a combos exclusivos para reunir a galera.</p>
-            </div>
-            <a href="/cardapio.html" class="btn-primary">Ver Cardápio Completo</a>
+    <section id="avaliacoes" class="event-section review-section" aria-labelledby="review-title">
+        <div class="event-container">
+            <h2 id="review-title">Avaliações no Google</h2>
+            <p>Encontre o perfil do Boteco Bangu no Google Maps para ler os comentários de quem já visitou ou deixar a sua avaliação.</p>
+            <a class="btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Boteco+Bangu%2C+Bangu+Shopping%2C+Rio+de+Janeiro">Buscar o Boteco no Google Maps</a>
         </div>
     </section>
 
-    <!-- Galeria Section -->
-    <section id="galeria" class="py-20 bg-white overflow-hidden">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-5xl font-paytone text-red-700 mb-12 text-center uppercase">Nosso Dia a Dia</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div class="gallery-item overflow-hidden rounded-lg shadow-lg">
-                    <img src="assets/img/01.png" alt="" class="w-full h-64 object-cover" loading="lazy">
+    <section id="contato" class="event-section contact-section" aria-labelledby="contact-title">
+        <div class="event-container section-columns">
+            <div>
+                <h2 id="contact-title">Como chegar</h2>
+                <p><strong>Bangu Shopping, 1º piso, próximo à chaminé</strong><br>
+                R. Fonseca, 240, Bangu, Rio de Janeiro — RJ, 21820-005</p>
+                <p><strong>Funcionamento</strong><br>Todos os dias, das 11h às 22h.</p>
+                <ul class="contact-links">
+                    <li><a href="https://wa.me/5521966041648">WhatsApp (21) 96604-1648</a></li>
+                    <li><a href="mailto:contato@botecobangu.com.br">contato@botecobangu.com.br</a></li>
+                    <li><a href="https://www.instagram.com/boteco.bangu/">@boteco.bangu</a></li>
+                </ul>
+            </div>
+            <div class="map-panel">
+                <p>Abra a rota até o shopping ou consulte o mapa aqui no site.</p>
+                <div class="site-actions map-actions">
+                    <a class="btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bangu+Shopping%2C+Rio+de+Janeiro">Traçar rota</a>
+                    <button class="btn-secondary" type="button" id="map-open" aria-controls="site-map" aria-expanded="false" hidden>Mostrar mapa</button>
                 </div>
-                <div class="gallery-item overflow-hidden rounded-lg shadow-lg">
-                    <img src="assets/img/02.png" alt="" class="w-full h-64 object-cover" loading="lazy">
-                </div>
-                <div class="gallery-item overflow-hidden rounded-lg shadow-lg">
-                    <img src="assets/img/03.png" alt="" class="w-full h-64 object-cover" loading="lazy">
-                </div>
-                <div class="gallery-item overflow-hidden rounded-lg shadow-lg">
-                    <img src="assets/img/04.png" alt="" class="w-full h-64 object-cover" loading="lazy">
-                </div>
+                <div id="site-map" class="site-map" hidden></div>
+                <template id="map-template">
+                    <iframe title="Mapa do Bangu Shopping" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3676.574635811776!2d-43.468894123847285!3d-22.871901337375276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9be0ff2fdfc555%3A0x867332c0d8d75e47!2sBangu%20Shopping!5e0!3m2!1spt-BR!2sbr!4v1710769000000!5m2!1spt-BR!2sbr" allowfullscreen></iframe>
+                </template>
             </div>
         </div>
     </section>
-
-    <!-- Contato / Map Section -->
-    <section id="contato" class="py-20 bg-gray-50">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <div class="rounded-2xl overflow-hidden shadow-2xl h-[400px]">
-                    <!-- Google Maps Iframe -->
-                    <iframe title="Mapa do Bangu Shopping" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3676.574635811776!2d-43.468894123847285!3d-22.871901337375276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9be0ff2fdfc555%3A0x867332c0d8d75e47!2sBangu%20Shopping!5e0!3m2!1spt-BR!2sbr!4v1710769000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                </div>
-                <div>
-                    <h2 class="text-3xl md:text-4xl font-paytone text-red-700 mb-8 uppercase">Onde Estamos</h2>
-                    <div class="space-y-6">
-                        <div class="flex items-start">
-                            <i class="fas fa-map-marker-alt text-2xl text-red-700 mt-1 mr-4"></i>
-                            <div>
-                                <h3 class="font-bold text-xl mb-1">Bangu Shopping - 1º Piso</h3>
-                                <p class="text-gray-600">R. Fonseca, 240 - Loja 130 - Bangu, Rio de Janeiro - RJ, 21820-005</p>
-                                <a class="site-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bangu+Shopping%2C+Rio+de+Janeiro">Como chegar ao Bangu Shopping</a>
-                            </div>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fab fa-whatsapp text-2xl text-green-500 mr-4"></i>
-                            <a href="https://wa.me/5521966041648" class="text-lg font-bold hover:text-red-700 transition-colors">+55 21 96604-1648</a>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="far fa-envelope text-2xl text-red-700 mr-4"></i>
-                            <a href="mailto:contato@botecobangu.com.br" class="text-lg hover:text-red-700 transition-colors">contato@botecobangu.com.br</a>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fab fa-instagram text-2xl text-pink-600 mr-4"></i>
-                            <a href="https://instagram.com/boteco.bangu" target="_blank" rel="noopener noreferrer" class="text-lg hover:text-red-700 transition-colors">@boteco.bangu</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-red-900 text-white py-12">
-        <div class="container mx-auto px-4 text-center">
-            <img src="assets/img/Logo_logo-site.png" alt="Boteco Bangu" class="h-20 mx-auto mb-6" loading="lazy">
-            <p class="text-xl font-montserrat italic mb-8">"O boteco mais raiz do Rio!"</p>
-            <div class="flex justify-center space-x-6 mb-8 text-2xl">
-                <a href="https://instagram.com/boteco.bangu" aria-label="Instagram do Boteco Bangu"><i class="fab fa-instagram hover:text-gold transition-colors"></i></a>
-                <a href="https://wa.me/5521966041648" aria-label="WhatsApp do Boteco Bangu"><i class="fab fa-whatsapp hover:text-gold transition-colors"></i></a>
+    <footer class="site-footer">
+        <div class="event-container">
+            <a href="/" class="site-brand"><img src="/assets/img/Logo_logo-site.png" alt="Boteco Bangu" loading="lazy" decoding="async"></a>
+            <div class="footer-links">
+                <a href="#galeria">Galeria</a>
+                <a href="#avaliacoes">Avaliações</a>
+                <a href="https://www.instagram.com/boteco.bangu/">Instagram</a>
+                <a href="https://wa.me/5521966041648">WhatsApp</a>
             </div>
-            <div class="border-t border-red-800 pt-8 text-sm opacity-60">
-                <p>&copy; 2026 Boteco Bangu. Todos os direitos reservados.</p>
-            </div>
+            <small>&copy; 2026 Boteco Bangu. Todos os direitos reservados.</small>
         </div>
     </footer>
 
-    <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/5521966041648" class="whatsapp-btn shadow-2xl" aria-label="Fale com o Boteco Bangu no WhatsApp" target="_blank" rel="noopener noreferrer">
-        <i class="fab fa-whatsapp"></i>
-    </a>
+    <a href="https://wa.me/5521966041648" class="whatsapp-btn" aria-label="Fale com o Boteco Bangu no WhatsApp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
 
-    <!-- Scripts -->
-    <script src="js/home.js" defer></script>
+    <script src="/js/home.js" defer></script>
 </body>
 </html>
