@@ -34,8 +34,8 @@
 
         function setOpen(open) {
             menu.hidden = !open;
-            menu.classList.toggle("hidden", !open);
             button.setAttribute("aria-expanded", String(open));
+            button.textContent = open ? "Fechar" : "Menu";
             button.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
         }
 
@@ -52,6 +52,23 @@
             }
         });
         mobile.addEventListener("change", () => setOpen(false));
+    }
+
+    function initMap() {
+        const button = document.getElementById("map-open");
+        const panel = document.getElementById("site-map");
+        const template = document.getElementById("map-template");
+
+        button.hidden = false;
+        button.addEventListener("click", () => {
+            const open = panel.hidden;
+            if (open && !panel.firstElementChild) {
+                panel.append(template.content.cloneNode(true));
+            }
+            panel.hidden = !open;
+            button.setAttribute("aria-expanded", String(open));
+            button.textContent = open ? "Ocultar mapa" : "Mostrar mapa";
+        });
     }
 
     function initCarousel() {
@@ -234,5 +251,6 @@
 
     initMenu();
     initCarousel();
+    initMap();
     initSchedule();
 })();
