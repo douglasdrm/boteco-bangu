@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://botecobangu.com.br/sitemap.xml

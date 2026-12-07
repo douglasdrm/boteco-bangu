@@ -3,7 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Boteco Bangu – O boteco mais raiz do Rio no Bangu Shopping</title>
+    <title>Boteco Bangu | Restaurante no Bangu Shopping, RJ</title>
+    <meta name="description" content="Boteco no Bangu Shopping, na Zona Oeste do Rio. Confira o cardápio, o Happy Hour diário das 16h às 20h e a programação de música ao vivo.">
+    <link rel="canonical" href="https://botecobangu.com.br/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Boteco Bangu | Restaurante no Bangu Shopping">
+    <meta property="og:description" content="Boteco no Bangu Shopping, na Zona Oeste do Rio. Confira o cardápio, o Happy Hour diário das 16h às 20h e a programação de música ao vivo.">
+    <meta property="og:url" content="https://botecobangu.com.br/">
+    <meta property="og:image" content="https://botecobangu.com.br/assets/img/04.png">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","@id":"https://botecobangu.com.br/#restaurante","name":"Boteco Bangu","url":"https://botecobangu.com.br/","description":"Boteco no Bangu Shopping, na Zona Oeste do Rio. Confira o cardápio, o Happy Hour diário das 16h às 20h e a programação de música ao vivo.","image":"https://botecobangu.com.br/assets/img/04.png","telephone":"+55 21 96604-1648","hasMenu":"https://botecobangu.com.br/cardapio.html","address":{"@type":"PostalAddress","streetAddress":"Rua Fonseca, 240","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"21820-005","addressCountry":"BR"},"sameAs":["https://www.instagram.com/boteco.bangu/"]}</script>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -25,12 +34,12 @@
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@400;700;900&family=Paytone+One&display=swap" rel="stylesheet">
     
-    <!-- Icons & Animations -->
+    <!-- Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
     
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/img/cropped-Logo_favicon.png">
@@ -47,9 +56,6 @@
     fbq('init', '915299581355320');
     fbq('track', 'PageView');
     </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=915299581355320&ev=PageView&noscript=1"
-    /></noscript>
     <!-- End Meta Pixel Code -->
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-V54PKFDRCZ"></script>
@@ -62,61 +68,127 @@
     </script>
 </head>
 <body class="bg-gray-50 text-gray-900">
+    <noscript><img alt="" width="1" height="1" hidden src="https://www.facebook.com/tr?id=915299581355320&amp;ev=PageView&amp;noscript=1"></noscript>
+    <a class="site-skip" href="#conteudo">Ir para o conteúdo</a>
 
     <!-- Header / Navbar -->
-    <nav class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-4 bg-transparent">
-        <div class="container mx-auto px-4 flex justify-between items-center max-w-full">
+    <nav class="site-nav" aria-label="Navegação principal">
+        <div class="site-nav-inner">
             <a href="/" class="flex items-center">
                 <img src="assets/img/Logo_logo-site.png" alt="Boteco Bangu" class="h-12 md:h-16">
             </a>
             
             <!-- Desktop Menu -->
-            <div class="hidden md:flex space-x-8 items-center font-bold text-white uppercase tracking-wider">
-                <a href="#inicio" class="hover:text-gold transition-colors">Início</a>
+            <div class="site-nav-links">
                 <a href="/cardapio.html" class="hover:text-gold transition-colors">Cardápio</a>
-                <a href="/jogos.html" class="text-gold animate-pulse"><i class="fas fa-gamepad mr-1"></i> Boteco Play</a>
-                <a href="#galeria" class="hover:text-gold transition-colors">Galeria</a>
+                <a href="/jogos.html" class="text-gold"><i class="fas fa-gamepad mr-1"></i> Boteco Play</a>
+                <a href="#happy-hour">Happy Hour</a>
+                <a href="#agenda">Agenda</a>
                 <a href="#contato" class="hover:text-gold transition-colors">Contato</a>
             </div>
             
             <!-- Mobile Menu Button -->
-            <button id="menu-btn" class="md:hidden text-white text-3xl">
+            <button id="menu-btn" class="site-menu-button" type="button" aria-label="Abrir menu" aria-controls="mobile-menu" aria-expanded="false" hidden>
                 <i class="fas fa-bars"></i>
             </button>
         </div>
         
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full p-6 flex flex-col space-y-4 text-white font-bold uppercase text-center shadow-xl">
-            <a href="#inicio" class="py-2 hover:bg-red-800 rounded">Início</a>
+        <div id="mobile-menu" class="site-menu-panel hidden" hidden>
             <a href="/cardapio.html" class="py-2 hover:bg-red-800 rounded">Cardápio</a>
             <a href="/jogos.html" class="py-2 text-gold border border-gold/30 rounded"><i class="fas fa-gamepad mr-1"></i> Boteco Play</a>
-            <a href="#galeria" class="py-2 hover:bg-red-800 rounded">Galeria</a>
+            <a href="#happy-hour" class="py-2">Happy Hour</a>
+            <a href="#agenda" class="py-2">Agenda</a>
             <a href="#contato" class="py-2 hover:bg-red-800 rounded">Contato</a>
         </div>
     </nav>
 
+    <main id="conteudo">
     <!-- Hero Section -->
-    <section id="inicio" class="relative h-screen flex items-center justify-center text-center text-white pt-20">
+    <section id="inicio" class="site-hero relative flex items-center justify-center text-center text-white">
         <!-- Background Carousel -->
-        <div class="hero-carousel-container">
-            <div class="hero-slide active" style="background-image: url('assets/img/04.png');"></div>
-            <div class="hero-slide" style="background-image: url('assets/img/03.png');"></div>
-            <div class="hero-slide" style="background-image: url('assets/img/02.png');"></div>
-            <div class="hero-slide" style="background-image: url('assets/img/01.png');"></div>
+        <div class="hero-carousel-container" aria-hidden="true">
+            <img class="hero-slide active" src="assets/img/04.png" alt="" fetchpriority="high">
+            <template id="hero-slides">
+                <img class="hero-slide" src="assets/img/03.png" alt="">
+                <img class="hero-slide" src="assets/img/02.png" alt="">
+                <img class="hero-slide" src="assets/img/01.png" alt="">
+            </template>
             <div class="hero-overlay"></div>
         </div>
         
-        <div class="relative z-20 px-4 max-w-4xl" data-aos="fade-up">
+        <div class="relative z-20 px-4 max-w-4xl">
             <h1 class="text-3xl md:text-7xl font-paytone mb-6 leading-tight uppercase">
-                O BOTECO MAIS <span class="text-gold">RAIZ</span> DO RIO CHEGOU!
+                Boteco Bangu <span class="text-gold block">no Bangu Shopping</span>
             </h1>
             <p class="text-lg md:text-2xl mb-10 font-montserrat">
                 Chopp gelado, petiscos incríveis e o melhor clima de boteco carioca no coração do Bangu Shopping.
             </p>
             <div class="flex flex-col md:flex-row gap-4 justify-center">
-                <a href="https://wa.me/5521966041648" class="btn-primary">Fale Conosco</a>
-                <a href="#galeria" class="btn-outline">Ver Fotos</a>
+                <a href="/cardapio.html" class="btn-primary">Ver cardápio</a>
+                <a href="https://wa.me/5521966041648" class="btn-outline">Fale pelo WhatsApp</a>
             </div>
+        </div>
+        <button id="hero-motion" class="hero-motion" type="button" hidden>Pausar imagens</button>
+    </section>
+
+    <section id="happy-hour" class="event-section happy-hour" aria-labelledby="happy-title">
+        <div class="event-container">
+            <div class="event-heading">
+                <h2 id="happy-title">Happy Hour <em>à Bangu</em></h2>
+                <p>Todos os dias, das <time datetime="16:00">16h</time> às <time datetime="20:00">20h</time>, no Bangu Shopping.</p>
+                <p id="happy-status" class="happy-status" hidden></p>
+            </div>
+            <ul class="offer-list">
+                <li><strong>50% de desconto</strong><span>Petiscos selecionados</span></li>
+                <li><strong>50% de desconto</strong><span>Caipirinha Sagatiba</span></li>
+                <li><strong>R$ 9,90</strong><span>Chopp da fábrica em caneca zero grau</span></li>
+                <li><strong>R$ 49,90</strong><span>Balde de Estrella Galicia com 4 unidades</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="agenda" class="event-section live-music" aria-labelledby="agenda-title">
+        <div class="event-container">
+            <div class="event-heading">
+                <h2 id="agenda-title">Música ao vivo em Bangu</h2>
+                <p>Confira a programação do Boteco Bangu, no Bangu Shopping.</p>
+            </div>
+            <h3 id="agenda-period">Programação semanal</h3>
+            <p id="agenda-message" hidden></p>
+            <ul id="agenda-list" class="show-list">
+                <li data-show="segunda-de-primeira" data-weekday="1">
+                    <span class="show-day">Segunda-feira</span>
+                    <h4>Segunda de Primeira</h4>
+                    <p class="show-artist">Édson Franklin</p>
+                    <time datetime="17:00">17h</time>
+                </li>
+                <li data-show="esquenta-de-quinta" data-weekday="4">
+                    <span class="show-day">Quinta-feira</span>
+                    <h4>Esquenta de Quinta</h4>
+                    <p class="show-artist">Édson Franklin</p>
+                    <time datetime="19:00">19h</time>
+                </li>
+                <li data-show="sexta-no-boteco" data-weekday="5">
+                    <span class="show-day">Sexta-feira</span>
+                    <h4>Sexta no Boteco</h4>
+                    <p class="show-artist">Édson Franklin</p>
+                    <time datetime="19:00">19h</time>
+                </li>
+                <li data-show="sabado-de-som" data-weekday="6">
+                    <span class="show-day">Sábado</span>
+                    <h4>Sábado de Som</h4>
+                    <p class="show-artist">Nanny Fonseca</p>
+                    <time datetime="19:00">19h</time>
+                </li>
+                <li data-show="domingou-no-bangu" data-weekday="0">
+                    <span class="show-day">Domingo</span>
+                    <h4>Domingou no Bangu</h4>
+                    <p class="show-artist">Édson Franklin</p>
+                    <time datetime="14:00">14h</time>
+                </li>
+            </ul>
+            <p class="agenda-note">Programação sujeita a alterações.</p>
         </div>
     </section>
 
@@ -124,10 +196,10 @@
     <section class="py-20 bg-white">
         <div class="container mx-auto px-4">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                <div data-aos="fade-right">
-                    <img src="assets/img/03.png" alt="O Sabor Carioca" class="rounded-2xl shadow-2xl" loading="lazy">
+                <div>
+                    <img src="assets/img/03.png" alt="" class="rounded-2xl shadow-2xl" loading="lazy">
                 </div>
-                <div data-aos="fade-left">
+                <div>
                     <h2 class="text-3xl md:text-5xl font-paytone text-red-700 mb-6 uppercase">O Verdadeiro Sabor Carioca</h2>
                     <p class="text-lg text-gray-700 mb-6 leading-relaxed">
                         No Boteco Bangu, a gente mantém viva a tradição dos botecos de bairro com um toque moderno e muito sabor. 
@@ -146,7 +218,7 @@
 
     <!-- Cardápio Teaser -->
     <section class="py-20 bg-red-50 text-center">
-        <div class="container mx-auto px-4" data-aos="zoom-in">
+        <div class="container mx-auto px-4">
             <h2 class="text-3xl md:text-5xl font-paytone text-red-700 mb-8 uppercase">Um Pouco do Nosso Cardápio</h2>
             <div class="max-w-4xl mx-auto mb-12">
                 <p class="text-xl text-gray-600">De clássicos como bolinho de feijoada a combos exclusivos para reunir a galera.</p>
@@ -160,17 +232,17 @@
         <div class="container mx-auto px-4">
             <h2 class="text-3xl md:text-5xl font-paytone text-red-700 mb-12 text-center uppercase">Nosso Dia a Dia</h2>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div class="gallery-item overflow-hidden rounded-lg shadow-lg" data-aos="flip-left">
-                    <img src="assets/img/01.png" alt="Galeria 1" class="w-full h-64 object-cover" loading="lazy">
+                <div class="gallery-item overflow-hidden rounded-lg shadow-lg">
+                    <img src="assets/img/01.png" alt="" class="w-full h-64 object-cover" loading="lazy">
                 </div>
-                <div class="gallery-item overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="100">
-                    <img src="assets/img/02.png" alt="Galeria 2" class="w-full h-64 object-cover" loading="lazy">
+                <div class="gallery-item overflow-hidden rounded-lg shadow-lg">
+                    <img src="assets/img/02.png" alt="" class="w-full h-64 object-cover" loading="lazy">
                 </div>
-                <div class="gallery-item overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="200">
-                    <img src="assets/img/03.png" alt="Galeria 3" class="w-full h-64 object-cover" loading="lazy">
+                <div class="gallery-item overflow-hidden rounded-lg shadow-lg">
+                    <img src="assets/img/03.png" alt="" class="w-full h-64 object-cover" loading="lazy">
                 </div>
-                <div class="gallery-item overflow-hidden rounded-lg shadow-lg" data-aos="flip-left" data-aos-delay="300">
-                    <img src="assets/img/04.png" alt="Galeria 4" class="w-full h-64 object-cover" loading="lazy">
+                <div class="gallery-item overflow-hidden rounded-lg shadow-lg">
+                    <img src="assets/img/04.png" alt="" class="w-full h-64 object-cover" loading="lazy">
                 </div>
             </div>
         </div>
@@ -180,11 +252,11 @@
     <section id="contato" class="py-20 bg-gray-50">
         <div class="container mx-auto px-4">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <div class="rounded-2xl overflow-hidden shadow-2xl h-[400px]" data-aos="fade-up">
+                <div class="rounded-2xl overflow-hidden shadow-2xl h-[400px]">
                     <!-- Google Maps Iframe -->
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3676.574635811776!2d-43.468894123847285!3d-22.871901337375276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9be0ff2fdfc555%3A0x867332c0d8d75e47!2sBangu%20Shopping!5e0!3m2!1spt-BR!2sbr!4v1710769000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    <iframe title="Mapa do Bangu Shopping" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3676.574635811776!2d-43.468894123847285!3d-22.871901337375276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9be0ff2fdfc555%3A0x867332c0d8d75e47!2sBangu%20Shopping!5e0!3m2!1spt-BR!2sbr!4v1710769000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
                 </div>
-                <div data-aos="fade-left">
+                <div>
                     <h2 class="text-3xl md:text-4xl font-paytone text-red-700 mb-8 uppercase">Onde Estamos</h2>
                     <div class="space-y-6">
                         <div class="flex items-start">
@@ -192,6 +264,7 @@
                             <div>
                                 <h3 class="font-bold text-xl mb-1">Bangu Shopping - 1º Piso</h3>
                                 <p class="text-gray-600">R. Fonseca, 240 - Loja 130 - Bangu, Rio de Janeiro - RJ, 21820-005</p>
+                                <a class="site-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bangu+Shopping%2C+Rio+de+Janeiro">Como chegar ao Bangu Shopping</a>
                             </div>
                         </div>
                         <div class="flex items-center">
@@ -204,7 +277,7 @@
                         </div>
                         <div class="flex items-center">
                             <i class="fab fa-instagram text-2xl text-pink-600 mr-4"></i>
-                            <a href="https://instagram.com/boteco.bangu" target="_blank" class="text-lg hover:text-red-700 transition-colors">@boteco.bangu</a>
+                            <a href="https://instagram.com/boteco.bangu" target="_blank" rel="noopener noreferrer" class="text-lg hover:text-red-700 transition-colors">@boteco.bangu</a>
                         </div>
                     </div>
                 </div>
@@ -212,15 +285,16 @@
         </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="bg-red-900 text-white py-12">
         <div class="container mx-auto px-4 text-center">
-            <img src="assets/img/Logo_logo-site.png" alt="Logo" class="h-20 mx-auto mb-6" loading="lazy">
+            <img src="assets/img/Logo_logo-site.png" alt="Boteco Bangu" class="h-20 mx-auto mb-6" loading="lazy">
             <p class="text-xl font-montserrat italic mb-8">"O boteco mais raiz do Rio!"</p>
             <div class="flex justify-center space-x-6 mb-8 text-2xl">
-                <a href="#"><i class="fab fa-facebook hover:text-gold transition-colors"></i></a>
-                <a href="https://instagram.com/boteco.bangu"><i class="fab fa-instagram hover:text-gold transition-colors"></i></a>
-                <a href="https://wa.me/5521966041648"><i class="fab fa-whatsapp hover:text-gold transition-colors"></i></a>
+                <a href="https://instagram.com/boteco.bangu" aria-label="Instagram do Boteco Bangu"><i class="fab fa-instagram hover:text-gold transition-colors"></i></a>
+                <a href="https://wa.me/5521966041648" aria-label="WhatsApp do Boteco Bangu"><i class="fab fa-whatsapp hover:text-gold transition-colors"></i></a>
             </div>
             <div class="border-t border-red-800 pt-8 text-sm opacity-60">
                 <p>&copy; 2026 Boteco Bangu. Todos os direitos reservados.</p>
@@ -229,13 +303,11 @@
     </footer>
 
     <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/5521966041648" class="whatsapp-btn shadow-2xl" target="_blank">
+    <a href="https://wa.me/5521966041648" class="whatsapp-btn shadow-2xl" aria-label="Fale com o Boteco Bangu no WhatsApp" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-whatsapp"></i>
     </a>
 
     <!-- Scripts -->
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script src="https://unpkg.com/feather-icons"></script>
-    <script src="js/main.js"></script>
+    <script src="js/home.js" defer></script>
 </body>
 </html>
